@@ -1,7 +1,7 @@
 import sys
 
 def html_it():
-    """Run coverage and make an HTML report for unicode.py."""
+    """Run coverage and make an HTML report for isolatin1.py."""
     import coverage
     cov = coverage.coverage()
     cov.start()
