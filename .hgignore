@@ -28,6 +28,7 @@ setuptools-*.egg
 .tox*
 .noseids
 .cache
+.hypothesis
 
 # Stuff in the test directory.
 zipmods.zip
