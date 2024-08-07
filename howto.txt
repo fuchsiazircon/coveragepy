@@ -8,6 +8,8 @@
         version_info = (4, 0, 2, "beta", 1)
         version_info = (4, 0, 2, "candidate", 1)
         version_info = (4, 0, 2, "final", 0)
+
+
     - make sure: _dev = 0
 - Edit supported Python version numbers. Search for "PYVERSIONS".
     - Especially README.rst and doc/index.rst
